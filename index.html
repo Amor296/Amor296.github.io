@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amr Alaa | Football Data Analyst &amp; AI Engineer</title>
+<meta name="claude:search" content="A dark, pitch-green personal portfolio for a football data analyst and AI engineer. Football-styled throughout: mowed-grass stripes, a portrait with player-card facts, scoreboard stats and match-minute section labels. It opens with animated stats, then a clickable case study of a football platform with screenshots, a scouting radar demo, filterable projects, quantum computing experiments, services and contact. Developer résumé site in the style of a sports-tech studio.">
+<meta name="description" content="Amr Alaa: football data analyst and AI engineer in Cairo, founder of Midan. Scouting, match analysis, AI products and quantum computing experiments.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://amor296.github.io/">
+<meta property="og:title" content="Amr Alaa | Football Data Analyst &amp; AI Engineer">
+<meta property="og:description" content="Founder of Midan. Football data, AI products and quantum experiments.">
+<meta property="og:image" content="https://amor296.github.io/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b3b2b'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='28' fill='%23ff6a3d' text-anchor='middle'%3EAA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Chakra+Petch:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#06110d;--bg2:#0a1a14;--card:#0e211a;--line:#1d3a2f;--ink:#eef7f2;--mute:#9db8ac;--pitch:#0e3b2c;--acc:#ff6a3d;--q:#7fd6ff;--ai:#a99bff;--ok:#5ef0a5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.4vw,52px);margin-bottom:14px}
+h3{font-size:21px;line-height:1.2}
+p{margin:0 0 12px}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);font-size:18px;max-width:62ch;margin-bottom:36px}
+.k{color:var(--acc);font:600 15px "Space Grotesk";margin-bottom:10px;display:block}
+nav{position:sticky;top:0;z-index:9;background:#06110dd9;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:22px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font:700 20px "Space Grotesk";margin-inline-end:auto}
+nav b em{font-style:normal;color:var(--acc)}
+nav a{text-decoration:none;color:var(--mute);font-size:15px;padding:8px 0}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid #ffffff40;background:none;color:var(--ink);font-size:16px;cursor:pointer;font-family:inherit}
+.btn:hover{border-color:var(--ink)}
+.btn.solid{background:var(--acc);border-color:var(--acc);color:#1a0b05}
+.btn.solid:hover{background:#ff8460}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+#hero{position:relative;background:radial-gradient(90% 80% at 85% 20%,#145a42 0,#0b3326 45%,var(--bg) 100%);overflow:hidden}
+#lines{position:absolute;inset:0;width:100%;height:100%;opacity:.13;pointer-events:none}
+#hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.live{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:#cfe5da;border:1px solid #ffffff26;border-radius:999px;padding:6px 14px 6px 12px;margin-bottom:22px;background:#ffffff0a}
+.live::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px #5ef0a533}
+#hero h1{font-size:clamp(48px,7.4vw,96px);line-height:.95;margin-bottom:18px}
+#hero h1 span{display:block;font-size:.42em;line-height:1.15;color:#cfe5da;font-weight:500;margin-top:14px}
+#hero p{font-size:18px;max-width:54ch;color:#c4dccf}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}
+.roles span{border:1px solid #ffffff2e;border-radius:10px;padding:7px 13px;font-size:14px;font-weight:500;background:#ffffff08}
+.roles .f{border-color:#5ef0a566;color:#9df5c6}.roles .a{border-color:#a99bff66;color:#cbc2ff}.roles .q{border-color:#7fd6ff66;color:var(--q)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:48px;padding-top:26px;border-top:1px solid #ffffff1f}
+.stats b{display:block;font:700 clamp(28px,3.4vw,42px)/1 "Space Grotesk";color:#fff}
+.stats span{font-size:13px;color:#a9cbbb;display:block;margin-top:6px}
+.vis{position:relative;max-width:470px;margin-inline:auto;width:100%;padding:24px 30px 36px}
+.vis::before{content:"";position:absolute;inset:8% 4% 2%;border-radius:40px;background:conic-gradient(from 200deg,#ff6a3d55,#7fd6ff44,#5ef0a544,#ff6a3d55);filter:blur(50px)}
+.photo{position:relative;margin:0;border-radius:28px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 50px 90px -30px #000,0 0 0 1px #ffffff33;background:var(--pitch)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo::after{content:"";position:absolute;inset:58% 0 0;background:linear-gradient(transparent,#041a12ee)}
+.photo figcaption{position:absolute;left:22px;bottom:18px;z-index:1;color:#fff;font:700 20px "Space Grotesk"}
+.photo figcaption span{display:block;font:400 14px Inter;color:#cfe5da;margin-top:2px}
+.chip{position:absolute;z-index:2;display:flex;align-items:center;gap:10px;background:#fffffff2;color:#0d1512;border-radius:16px;padding:10px 14px;box-shadow:0 20px 40px -16px #000;font-size:13px;line-height:1.25}
+.chip b{display:block;font:700 18px "Space Grotesk"}
+.chip i{width:36px;height:36px;border-radius:11px;flex:none;display:grid;place-items:center;font:700 15px "Space Grotesk";font-style:normal;color:#fff}
+.c1{top:56px;left:0}.c1 i{background:#13845e}
+.c2{top:47%;right:0}.c2 i{background:var(--acc)}
+.c3{bottom:8px;left:8px}.c3 i{background:#0b86b8}
+.strip{background:#041009;border-block:1px solid var(--line);color:#8fb3a3;overflow:hidden;white-space:nowrap;padding:16px 0;font:500 16px "Space Grotesk"}
+.strip div{display:inline-block;animation:mq 45s linear infinite}
+.strip span{margin:0 18px}.strip span::after{content:"◆";margin-left:36px;color:#ff6a3d88;font-size:10px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+#midan .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:start}
+.frame{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#0b1713;box-shadow:0 40px 80px -40px #000}
+.bar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#10241c;border-bottom:1px solid var(--line)}
+.bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.bar i+i{background:#febc2e}.bar i+i+i{background:#28c840}
+.bar span{margin-left:12px;flex:1;background:#06110d;border-radius:8px;padding:4px 12px;font-size:13px;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.frame img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.tabs button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--mute);font:500 15px Inter;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:#06110d;border-color:var(--ink)}
+.tabnote{color:var(--mute);font-size:15px;margin-top:12px;min-height:48px}
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:6px 0 24px}
+.big div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.big b{display:block;font:700 34px/1 "Space Grotesk";color:#fff}
+.big span{font-size:14px;color:var(--mute)}
+ul.ticks{list-style:none;padding:0;margin:0 0 18px}
+ul.ticks li{padding:10px 0 10px 26px;border-bottom:1px solid var(--line);position:relative;font-size:15px;color:#cfe0d8}
+ul.ticks li b{color:#fff}
+ul.ticks li::before{content:"";position:absolute;left:4px;top:18px;width:9px;height:9px;border-radius:50%;background:var(--acc)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.tags span{font-size:13px;border:1px solid var(--line);border-radius:6px;padding:3px 9px;color:#cfe0d8;background:#ffffff06}
+#scout{background:var(--bg2)}
+#scout .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.radar{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px}
+.radar svg{width:100%;height:auto;display:block}
+.seg{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.seg button{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--mute);font:500 15px Inter;cursor:pointer}
+.seg button[aria-pressed=true]{border-color:var(--acc);color:#fff;background:#ff6a3d22}
+.pct{display:grid;gap:10px;margin-top:8px}
+.pct div{display:grid;grid-template-columns:120px minmax(0,1fr) 38px;gap:12px;align-items:center;font-size:14px;color:var(--mute)}
+.pct u{display:block;height:8px;border-radius:9px;background:#ffffff12;text-decoration:none;overflow:hidden}
+.pct u i{display:block;height:100%;border-radius:9px;background:var(--acc);transition:width .5s}
+.pct b{color:#fff;text-align:right;font-family:"Space Grotesk"}
+.note{font-size:13px;color:#7f9b8f;margin-top:12px}
+.tracks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.track{border-radius:22px;padding:28px;border:1px solid var(--line);background:var(--card);position:relative;overflow:hidden}
+.track::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--c)}
+.track small{color:var(--c);font:600 14px "Space Grotesk"}
+.track h3{margin:8px 0 12px;font-size:26px}
+.track p{color:var(--mute);font-size:15px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mute);font:500 15px Inter;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:#06110d;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.proj{border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px;background:var(--card);text-decoration:none;transition:transform .18s,border-color .18s}
+.proj:hover{transform:translateY(-4px);border-color:var(--c)}
+.proj.wide{grid-column:span 2;background:linear-gradient(135deg,#123d2e,var(--card) 70%)}
+.proj .tag{font:600 13px "Space Grotesk";color:var(--c)}
+.proj h3{font-size:22px}
+.proj p{color:var(--mute);font-size:15px;margin:0;flex:1}
+.proj em{font-style:normal;font-size:14px;font-weight:600;color:#fff}
+.proj em::after{content:" →";color:var(--c)}
+#quantum{background:radial-gradient(80% 90% at 15% 40%,#0c3550,#06141d 70%)}
+#quantum .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+#quantum .k{color:var(--q)}
+#quantum .lead{color:#a8c6d6}
+.circ{background:#0a2433cc;border:1px solid #1e4a62;border-radius:22px;padding:22px}
+.circ svg{width:100%;height:auto}
+.qitems{display:grid;gap:12px}
+.qitems a{display:block;text-decoration:none;border:1px solid #1e4a62;border-radius:16px;padding:18px;background:#0a2433}
+.qitems a:hover{border-color:var(--q)}
+.qitems b{font:700 19px "Space Grotesk"}
+.qitems span{display:block;color:#a8c6d6;font-size:15px;margin-top:4px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.steps div{padding:26px;border-inline-end:1px solid var(--line);background:var(--card)}
+.steps div:last-child{border:0}
+.steps b{display:block;font:700 44px/1 "Space Grotesk";color:var(--acc);margin-bottom:14px}
+.steps p{color:var(--mute);font-size:15px;margin:6px 0 0}
+#services{background:var(--bg2)}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.svc div{border:1px solid var(--line);border-radius:22px;padding:28px;background:var(--card);display:flex;flex-direction:column}
+.svc h3{font-size:24px;margin-bottom:8px}
+.svc p{color:var(--mute);font-size:15px}
+.svc ul{padding-left:18px;margin:0 0 20px;font-size:15px;color:#cfe0d8;flex:1}
+.svc li{margin:5px 0}
+.svc a{align-self:flex-start;font-weight:600;font-size:15px;color:var(--acc);text-decoration:none;padding:8px 0}
+.tl div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.tl time{color:var(--acc);font:600 15px "Space Grotesk";padding-top:2px}
+.tl p{color:var(--mute);font-size:15px;margin:6px 0 0}
+#contact{background:radial-gradient(70% 100% at 50% 100%,#17694d,#0b3326 55%,var(--bg));text-align:center}
+#contact h2{font-size:clamp(40px,6.4vw,84px)}
+#contact p{color:#cfe5da;max-width:56ch;margin:0 auto 26px;font-size:18px}
+#contact .cta{justify-content:center}
+.mail{font:600 clamp(18px,2.4vw,24px) "Space Grotesk";color:#fff;margin-bottom:8px!important}
+footer{background:#030a07;color:#7f9b8f;font-size:14px;text-align:center;padding:22px 16px}
+@media(max-width:960px){#hero .wrap,#midan .wrap,#scout .wrap,#quantum .wrap{grid-template-columns:minmax(0,1fr)}.tracks,.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps div:nth-child(2){border-inline-end:0}.steps div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:640px){.tracks,.grid,.svc,.big{grid-template-columns:minmax(0,1fr)}.proj.wide{grid-column:auto}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.tl div{grid-template-columns:minmax(0,1fr);gap:2px}nav .links{display:none}.steps{grid-template-columns:minmax(0,1fr)}.steps div{border-inline-end:0;border-bottom:1px solid var(--line)}.vis{padding:18px 8px 30px}.chip{font-size:12px;padding:8px 10px}.chip b{font-size:15px}.pct div{grid-template-columns:96px minmax(0,1fr) 34px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.strip div{animation:none}.proj,.pct u i{transition:none}}
+/* football layer */
+#hero{background:radial-gradient(90% 80% at 85% 20%,#1a6b4f00 0,#06110d00 40%,#06110dcc 100%),repeating-linear-gradient(90deg,#0f4734 0 110px,#0b3b2b 110px 220px)}
+#lines{opacity:.2}
+.k{display:inline-flex;align-items:center;gap:10px;background:#000;border:1px solid #ffffff22;border-radius:8px;padding:5px 12px 5px 6px;color:#fff;font:600 14px "Space Grotesk"}
+.k i{font:700 14px "Chakra Petch",monospace;font-style:normal;background:var(--acc);color:#1a0b05;border-radius:5px;padding:1px 7px}
+.ball{width:22px;height:22px;vertical-align:-4px;margin-inline-end:8px}
+.stats{gap:10px;border:0;padding:0}
+.stats div{background:#000000b3;border:1px solid #ffffff22;border-radius:12px;padding:14px 16px}
+.stats b{font-family:"Chakra Petch","Space Grotesk";color:#ffcf6b;letter-spacing:.02em}
+.strip{background:#050505 radial-gradient(#ffffff10 1px,transparent 1.5px) 0 0/6px 6px;color:#ffb36b;font-family:"Chakra Petch","Space Grotesk"}
+.card-top{position:absolute;z-index:1;top:16px;left:16px;right:16px;display:flex;justify-content:space-between;align-items:flex-start}
+.card-top b{font:700 15px "Chakra Petch";background:#000000a6;color:#ffcf6b;border-radius:8px;padding:6px 10px;line-height:1.2;text-align:center}
+.card-top b span{display:block;font:500 11px Inter;color:#fff}
+.facts{display:flex;gap:16px;margin-top:8px;font:500 12px Inter;color:#cfe5da}
+.photo .facts span{font:500 12px Inter;margin:0}
+.facts span b{display:block;font:700 14px "Chakra Petch";color:#fff}
+.half{position:relative;background-image:radial-gradient(circle at 50% 0,transparent 109px,#ffffff12 110px 112px,transparent 113px),linear-gradient(#ffffff12,#ffffff12);background-size:100% 100%,100% 2px;background-repeat:no-repeat}
+.proj{position:relative;overflow:hidden}
+.proj .no{position:absolute;right:14px;top:-6px;font:700 84px/1 "Chakra Petch";color:var(--c);opacity:.12;pointer-events:none}
+.steps{background:repeating-linear-gradient(90deg,#0f4734 0 25%,#0b3b2b 25% 50%);border-color:#ffffff33}
+.steps div{background:none;border-color:#ffffff33}
+.steps b{color:#ffcf6b;font-family:"Chakra Petch"}
+.steps small{display:block;color:#cfe5da;font-size:13px;margin-bottom:4px}
+.steps p{color:#d7ebe1}
+.tl time{font-family:"Chakra Petch"}
+#contact{background:radial-gradient(70% 100% at 50% 100%,#17694d00,#06110dcc 75%),repeating-linear-gradient(90deg,#0f4734 0 110px,#0b3b2b 110px 220px)}
+.whistle{font:700 15px "Chakra Petch";color:#ffcf6b;margin-bottom:14px!important}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Amr Alaa<em>.</em></b><span class="links" style="display:contents"><a href="#midan">Midan</a><a href="#scout">Scouting</a><a href="#work">Projects</a><a href="#quantum">Quantum</a><a href="#services">Services</a></span><a class="btn solid" href="#contact" style="min-height:42px;padding:0 20px">Work with me</a></div></nav>
+
+<header id="hero" class="band">
+<svg id="lines" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2"><rect x="40" y="40" width="1120" height="620"/><line x1="600" y1="40" x2="600" y2="660"/><circle cx="600" cy="350" r="90"/><rect x="40" y="190" width="170" height="320"/><rect x="990" y="190" width="170" height="320"/><rect x="40" y="275" width="60" height="150"/><rect x="1100" y="275" width="60" height="150"/><path d="M210 290a70 70 0 0 1 0 120M990 290a70 70 0 0 0 0 120"/></g></svg>
+<div class="wrap">
+<div>
+<h1>Amr Alaa<span>Football data analyst and AI engineer who ships real products.</span></h1>
+<p>Final-year AI student in Cairo and founder of Midan, a live bilingual platform where coaches, players, agents and academies assess and develop players. I built all of it: data, models, AI features, backend and frontend.</p>
+<div class="roles"><span class="f">Football data analysis</span><span class="a">AI engineering</span><span>Full-stack</span><span class="q">Quantum computing, learning in public</span></div>
+<div class="cta"><a class="btn solid" href="https://midan.prod.page/en">See Midan live</a><a class="btn" href="#work">View projects</a><a class="btn" href="https://github.com/Amor296">GitHub</a></div>
+<div class="stats">
+<div><b data-n="4687">4,687</b><span>player-seasons in my scouting engine</span></div>
+<div><b data-n="7">7</b><span>leagues of match data</span></div>
+<div><b data-n="110" data-s="+">110+</b><span>automated tests on every push</span></div>
+<div><b data-n="70">70</b><span>drills with diagrams I shipped</span></div>
+</div>
+</div>
+<div class="vis">
+<figure class="photo"><img src="img/amr.jpg" alt="Amr Alaa"><figcaption>Amr Alaa<div class="facts"><span><b>Midan</b>Club</span><span><b>Egypt</b>Nation</span><span><b>2027</b>Class</span></div></figcaption></figure>
+<div class="chip c1"><i>M</i><div><b>Midan is live</b>midan.prod.page</div></div>
+<div class="chip c2"><i>AI</i><div><b>90%</b>Arabic + English search hit rate</div></div>
+<div class="chip c3"><i>ψ</i><div><b>Qiskit</b>Grover &amp; Bell-state experiments</div></div>
+</div>
+</div></header>
+<div class="strip" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="midan" class="band"><div class="wrap">
+<div>
+<div class="frame"><div class="bar"><i></i><i></i><i></i><span id="url">midan.prod.page/en</span></div><img id="shot" src="img/home.png" alt="Midan home page"></div>
+<div class="tabs" role="tablist" id="tabs"></div>
+<p class="tabnote" id="tabnote"></p>
+</div>
+<div>
+<span class="k"><i>10'</i>Case study</span>
+<h2>Midan: one platform for the whole football pathway</h2>
+<p class="lead" style="margin-bottom:22px">Arab academies track players on paper and WhatsApp. I built one place where the coach assesses, the player trains, the agent scouts and the academy reports to parents, in Arabic and English.</p>
+<div class="big"><div><b>4</b><span>account types, one product</span></div><div><b>27</b><span>Four Corner assessment criteria</span></div><div><b>2</b><span>languages, right-to-left and left-to-right</span></div><div><b>0</b><span>sign-up needed to try it as a coach</span></div></div>
+<ul class="ticks">
+<li><b>AI with a safety net:</b> Gemini builds sessions and scouting notes, with a rule-based fallback and daily caps so it never goes down</li>
+<li><b>Tactics board</b> that reads team shape, offside line, overloads and passing lanes</li>
+<li><b>Parent reports</b> as monthly PDFs and WhatsApp-ready messages</li>
+<li><b>Production quality:</b> 110+ tests in CI on SQLite and PostgreSQL, Docker, pre-rendered pages for search engines</li>
+</ul>
+<div class="tags"><span>Python</span><span>FastAPI</span><span>React 19</span><span>TypeScript</span><span>PostgreSQL</span><span>Gemini</span><span>Docker</span><span>GitHub Actions</span></div>
+<div class="cta" style="margin-top:18px"><a class="btn solid" href="https://midan.prod.page/en">Try it, no sign-up</a><a class="btn" href="https://midan.prod.page/">النسخة العربية</a></div>
+</div>
+</div></section>
+
+<section id="scout" class="band"><div class="wrap">
+<div>
+<span class="k"><i>23'</i>Scouting report</span>
+<h2>Percentiles, not opinions</h2>
+<p class="lead">Midan's scouting engine ranks every player against others in the same position, then finds statistical twins. Pick a profile to see the shape a scout looks for.</p>
+<div class="seg" id="seg"></div>
+<div class="pct" id="pct"></div>
+<p class="note">Illustrative profiles to show the method, not a real player's data.</p>
+</div>
+<div class="radar"><svg id="radar" viewBox="0 0 420 400" role="img" aria-label="Radar chart of the selected player profile"></svg></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<span class="k"><i>34'</i>Three positions</span>
+<h2>Where football, AI and qubits meet</h2>
+<p class="lead">I pick a real question, build the smallest thing that answers it, measure it, and ship it.</p>
+<div class="tracks">
+<div class="track" style="--c:#5ef0a5"><small>Football data analyst</small><h3>From events to insight</h3><p>Tactical breakdowns of finals from StatsBomb event data: pass maps, heatmaps, shot maps, xG flow, head-to-heads and scouting dashboards for the big five leagues.</p><div class="tags"><span>pandas</span><span>mplsoccer</span><span>StatsBomb</span><span>xG</span></div></div>
+<div class="track" style="--c:#a99bff"><small>AI engineer</small><h3>Models that ship</h3><p>LLM features in production, search by meaning in Arabic and English, gradient-boosting models with web demos, PySpark at scale, and agents built spec-first with evals.</p><div class="tags"><span>Gemini</span><span>scikit-learn</span><span>PySpark</span><span>Agents</span></div></div>
+<div class="track" style="--c:#7fd6ff"><small>Quantum computing</small><h3>Qubits, hands on</h3><p>Grover's algorithm searching a cipher key, Bell-state entanglement in Qiskit, and a weekly digest of new quantum papers that picks my next experiment.</p><div class="tags"><span>Qiskit</span><span>Grover</span><span>IBM Quantum</span></div></div>
+</div>
+</div></section>
+
+<section id="work" class="band half" style="background:var(--bg2)"><div class="wrap">
+<span class="k"><i>45'</i>The squad</span>
+<h2>Projects in the starting eleven</h2>
+<p class="lead">All public on GitHub.</p>
+<div class="filters" id="filters"></div>
+<div class="grid" id="projects"></div>
+</div></section>
+
+<section id="quantum" class="band"><div class="wrap">
+<div>
+<span class="k"><i>58'</i>Learning in public</span>
+<h2>Learning quantum computing, one circuit at a time</h2>
+<p class="lead">My public lab gives every new thing in football analytics, AI or quantum its own small experiment and a note on what I learned. A GitHub Action gathers the week's papers every Sunday.</p>
+<div class="qitems">
+<a href="https://github.com/Amor296/AND-Grover-Quantum-Cryptanalysis"><b>Grover quantum cryptanalysis</b><span>Grover's algorithm finding the key of a 4-bit AND-based cipher in Qiskit, built for IBM Quantum hardware.</span></a>
+<a href="https://github.com/Amor296/learning-lab"><b>Entanglement with a Bell state</b><span>Two qubits that each look random, yet always agree.</span></a>
+</div>
+</div>
+<div class="circ">
+<svg viewBox="0 0 420 210" role="img" aria-label="Bell state circuit: Hadamard on the first qubit, then a CNOT, then measurement of both qubits">
+<g stroke="#7fd6ff" stroke-width="2" fill="none"><line x1="44" y1="60" x2="392" y2="60"/><line x1="44" y1="140" x2="392" y2="140"/><line x1="222" y1="60" x2="222" y2="155"/></g>
+<g font-family="Space Grotesk" fill="#e6f5ff" font-size="17"><text x="4" y="66">|0⟩</text><text x="4" y="146">|0⟩</text></g>
+<rect x="110" y="38" width="44" height="44" rx="9" fill="#ff6a3d"/><text x="132" y="67" text-anchor="middle" font-family="Space Grotesk" font-size="22" fill="#1a0b05">H</text>
+<circle cx="222" cy="60" r="7" fill="#7fd6ff"/><circle cx="222" cy="140" r="15" fill="#0a2433" stroke="#7fd6ff" stroke-width="2"/><line x1="207" y1="140" x2="237" y2="140" stroke="#7fd6ff" stroke-width="2"/>
+<g fill="#0a2433" stroke="#e6f5ff" stroke-width="2"><rect x="300" y="40" width="48" height="40" rx="7"/><rect x="300" y="120" width="48" height="40" rx="7"/></g>
+<g fill="none" stroke="#e6f5ff" stroke-width="2"><path d="M310 72A14 14 0 0 1 338 72"/><path d="M310 152A14 14 0 0 1 338 152"/><line x1="324" y1="72" x2="334" y2="52"/><line x1="324" y1="152" x2="334" y2="132"/></g>
+<text x="210" y="196" text-anchor="middle" font-family="Inter" font-size="14" fill="#a8c6d6">result: 00 or 11, never 01 or 10</text>
+</svg>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<span class="k"><i>67'</i>Game plan</span>
+<h2>Spec first, tested at every step</h2>
+<p class="lead">The way modern AI teams build: nothing is called done until a number says so.</p>
+<div class="steps">
+<div><b>1</b><small>Pre-match</small><h3>Spec</h3><p>Write what it must do and for whom, before any code.</p></div>
+<div><b>2</b><small>First half</small><h3>Small tasks</h3><p>Split the work so each piece can be checked on its own.</p></div>
+<div><b>3</b><small>Half-time check</small><h3>Test or metric</h3><p>Decide the pass bar first: a test, an eval set, a hit rate.</p></div>
+<div><b>4</b><small>Second half</small><h3>Ship and measure</h3><p>Release it live, watch it, and fix what the numbers show.</p></div>
+</div>
+</div></section>
+
+<section id="services" class="band half"><div class="wrap">
+<span class="k"><i>76'</i>Services</span>
+<h2>What I can build for you</h2>
+<p class="lead">For clubs, academies, agents, startups and teams that need data turned into something people use.</p>
+<div class="svc" id="svc"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<span class="k"><i>85'</i>Career</span>
+<h2>Founder before graduation</h2>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<section id="contact" class="band"><div class="wrap">
+<h2>Let's build something great.</h2>
+<p class="whistle">90' · Full time</p>
+<p>Available for roles in Egypt or remote, and for football analysis, AI and web projects.</p>
+<p class="mail">eng.amr.alaa1@gmail.com</p>
+<div class="cta"><button class="btn solid" id="copy" type="button">Copy email</button><a class="btn" href="mailto:eng.amr.alaa1@gmail.com">Email me</a><a class="btn" href="https://github.com/Amor296">GitHub</a><a class="btn" href="https://midan.prod.page/en">Midan</a></div>
+</div></section>
+<footer>© 2027 Amr Alaa · Football data analyst and AI engineer</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const M=['Python','FastAPI','React','TypeScript','PostgreSQL','StatsBomb','xG models','mplsoccer','scikit-learn','PySpark','Qiskit','Docker','GitHub Actions','AI agents','Embeddings'];
+$('mq').innerHTML=[...M,...M].map(s=>`<span>${s}</span>`).join('');
+
+const S=[
+['Home','home.png','midan.prod.page/en','The public home page, in Arabic and English, pre-rendered so search engines can read it.'],
+['Coaches','coaches.png','midan.prod.page/en','Assessments, development plans, AI-built sessions, training load and parent reports.'],
+['Agents','agents.png','midan.prod.page/en','Scouting engine over 4,687 player-seasons with percentiles, filters and player twins.'],
+['Drills','drills.png','midan.prod.page/en/drill-library','A library of 70 drills with pitch diagrams, searchable by meaning.']
+];
+const tab=i=>{const [n,f,u,t]=S[i];$('shot').src='img/'+f;$('shot').alt='Midan '+n+' screen';$('url').textContent=u;$('tabnote').textContent=t;[...$('tabs').children].forEach((b,j)=>b.setAttribute('aria-selected',j==i))};
+$('tabs').innerHTML=S.map(([n],i)=>`<button role="tab" type="button" id="tab-${i}">${n}</button>`).join('');
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)tab(+b.id.split('-')[1])});
+tab(0);
+
+const AX=['Finishing','Chance creation','Dribbling','Progressive passing','Pressing','Ball recovery'];
+const PR=[['Inverted winger',[78,86,92,70,55,38]],['Box-to-box midfielder',[52,64,58,84,88,90]],['Target striker',[93,48,42,40,72,50]]];
+const draw=k=>{
+const v=PR[k][1],cx=210,cy=195,R=140,pt=(i,r)=>{const a=-Math.PI/2+i*2*Math.PI/AX.length;return [cx+Math.cos(a)*r,cy+Math.sin(a)*r]};
+let s='';
+[.25,.5,.75,1].forEach(f=>s+=`<polygon points="${AX.map((_,i)=>pt(i,R*f).join(',')).join(' ')}" fill="none" stroke="#ffffff1f"/>`);
+AX.forEach((a,i)=>{const [x,y]=pt(i,R),[lx,ly]=pt(i,R+26);s+=`<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="#ffffff1a"/><text x="${lx}" y="${ly+4}" text-anchor="${lx<cx-10?'end':lx>cx+10?'start':'middle'}" fill="#9db8ac" font-size="13" font-family="Inter">${a}</text>`});
+s+=`<polygon points="${v.map((n,i)=>pt(i,R*n/100).join(',')).join(' ')}" fill="#ff6a3d40" stroke="#ff6a3d" stroke-width="3" stroke-linejoin="round"/>`;
+v.forEach((n,i)=>{const [x,y]=pt(i,R*n/100);s+=`<circle cx="${x}" cy="${y}" r="5" fill="#fff" stroke="#ff6a3d" stroke-width="2"/>`});
+$('radar').innerHTML=s;
+$('pct').innerHTML=AX.map((a,i)=>`<div><span>${a}</span><u><i style="width:${v[i]}%"></i></u><b>${v[i]}</b></div>`).join('');
+[...$('seg').children].forEach((b,j)=>b.setAttribute('aria-pressed',j==k));
+};
+$('seg').innerHTML=PR.map(([n],i)=>`<button type="button" id="p-${i}">${n}</button>`).join('');
+$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)draw(+b.id.split('-')[1])});
+draw(0);
+
+const C={Football:'#5ef0a5',AI:'#a99bff',Data:'#ff9a78',Quantum:'#7fd6ff'};
+const P=[
+['Football','Euro 2024 final, tactical dashboard','Interactive dashboard on StatsBomb data: pass maps, heatmaps, carries, and a Yamal vs Saka head-to-head.','Euro2024-Tactical-Analysis',1],
+['AI','Who is on the ball?','Gradient boosting on World Cup 2022 data: knowing the player improves next-action prediction. Runs in the browser.','learning-lab'],
+['Football','World Cup 2022 final','Argentina vs France: shot maps, goalkeeper performance and xG flow momentum.','World-Cup-Final-2022-Analysis'],
+['Football','NextGen Scout, big five leagues','Scouting dashboard with xG metrics, market value projections and player comparisons.','NextGen-Scout-Big5'],
+['AI','Search by meaning, Arabic and English','Gemini embeddings find the right drill 90% of the time, against 23% for keyword search.','learning-lab',1],
+['Football','Leicester 2016, a title team\'s DNA','Kanté\'s defensive work and Mahrez\'s creative efficiency against Bournemouth.','Leicester-vs-Bournemouth-Tactical-Analysis-2016'],
+['AI','Apply Agent','Paste a job posting, get an ATS-ready tailored CV, a match report and a cover letter that waits for approval.','apply-agent'],
+['Data','Spark churn prediction','PySpark pipeline on 500,000 records, 67.84% recall with weighted logistic regression.','Spark-Churn-Prediction'],
+['Data','E-commerce data analysis','Which products drive profit, which customers stay loyal, how seasons move revenue.','E-commerce_Data_Analysis'],
+['Quantum','Grover quantum cryptanalysis','Grover\'s search for a 4-bit cipher key in Qiskit.','AND-Grover-Quantum-Cryptanalysis']
+];
+const F=['All','Football','AI','Data','Quantum'];
+const show=f=>{$('projects').innerHTML=P.map((p,i)=>[...p.slice(0,4),p[4],i+1]).filter(p=>f=='All'||p[0]==f).map(([t,n,d,r,w,no])=>`<a class="proj${w&&f=='All'?' wide':''}" style="--c:${C[t]}" href="https://github.com/Amor296/${r}"><span class="no" aria-hidden="true">${no}</span><span class="tag">${t}</span><h3>${n}</h3><p>${d}</p><em>View on GitHub</em></a>`).join('');[...$('filters').children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==f))};
+$('filters').innerHTML=F.map(f=>`<button type="button" id="f-${f}">${f}</button>`).join('');
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.textContent)});
+show('All');
+
+const V=[
+['Football data analysis','Match, opponent and scouting work that coaches and agents can act on.',['Tactical match reports with pass maps, shot maps and xG','Scouting shortlists, percentiles and player twins','Player development tracking for academies']],
+['AI features and agents','LLMs wired into real products, with a fallback when the AI is down.',['Chat, generation and search by meaning in Arabic and English','AI agents built spec-first with evals','Prediction models with a web demo']],
+['Full-stack web platforms','From idea to a live site with accounts, database and tests.',['FastAPI, React and PostgreSQL','Bilingual, right-to-left ready pages','PDF reports, CI tests and deployment']],
+['Data analysis and dashboards','Clear answers to business questions from large datasets.',['Sales and customer analysis','Big-data pipelines in PySpark','Interactive dashboards']]
+];
+$('svc').innerHTML=V.map(([h,p,l])=>`<div><h3>${h}</h3><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a href="mailto:eng.amr.alaa1@gmail.com?subject=${encodeURIComponent(h)}">Ask about this →</a></div>`).join('');
+
+const T=[
+['Sep 2026 – now','Founder, Midan','Built and launched a bilingual football platform alone: scouting engine, AI features, assessments, reports, 110+ tests.'],
+['Jun 2025 – now','Co-founder and programming instructor, Thoth Gate','Co-founded an education startup teaching programming to preparatory-school students; delivered a 3-month course inside schools.'],
+['Apr – May 2025','Database developer, Alumni App','Designed the ERD, schema and SQL backend for a platform linking Egyptian graduates abroad with events at home.'],
+['Oct – Dec 2024','System analyst, Online Book Store','Analysed and documented a full online store: use cases, data flow diagrams and feasibility study.'],
+['2023 – 2027','B.Sc. Computer Science, AI major','Egyptian Chinese University, Cairo. Final year, grade Very Good.']
+];
+$('tl').innerHTML=T.map(([d,r,t])=>`<div><time>${d}</time><div><h3>${r}</h3><p>${t}</p></div></div>`).join('');
+
+$('copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('eng.amr.alaa1@gmail.com');e.target.textContent='Copied'}catch(_){e.target.textContent='Select the email above'}});
+
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+document.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n,s=el.dataset.s||'',t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1400),e=1-(1-k)**3;el.textContent=Math.round(n*e).toLocaleString('en')+s;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+}
+}
+</script>
+</body>
+</html>
